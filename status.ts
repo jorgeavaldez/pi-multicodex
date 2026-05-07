@@ -1,21 +1,21 @@
-import type { Api, Model } from "@mariozechner/pi-ai";
+import type { Api, Model } from "@earendil-works/pi-ai";
 import type {
 	ExtensionCommandContext,
 	ExtensionContext,
-} from "@mariozechner/pi-coding-agent";
-import { getSettingsListTheme } from "@mariozechner/pi-coding-agent";
+} from "@earendil-works/pi-coding-agent";
+import { getSettingsListTheme } from "@earendil-works/pi-coding-agent";
 import {
 	Container,
 	type SettingItem,
 	SettingsList,
 	Text,
-} from "@mariozechner/pi-tui";
+} from "@earendil-works/pi-tui";
+import type { AccountManager } from "./account-manager";
 import {
 	getAgentSettingsPath,
 	readJsonObjectFileAsync,
 	writeJsonObjectFileAsync,
-} from "pi-provider-utils/agent-paths";
-import type { AccountManager } from "./account-manager";
+} from "./agent-paths";
 import { PROVIDER_ID } from "./provider";
 import type { CodexUsageSnapshot } from "./usage";
 

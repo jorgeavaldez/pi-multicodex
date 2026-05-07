@@ -1,8 +1,7 @@
 import {
 	type OAuthCredentials,
 	refreshOpenAICodexToken,
-} from "@mariozechner/pi-ai/oauth";
-import { normalizeUnknownError } from "pi-provider-utils/streams";
+} from "@earendil-works/pi-ai/oauth";
 import { loadImportedOpenAICodexAuth } from "./auth";
 import { isAccountAvailable, pickBestAccount } from "./selection";
 import {
@@ -11,6 +10,7 @@ import {
 	type StorageData,
 	saveStorage,
 } from "./storage";
+import { normalizeUnknownError } from "./stream-utils";
 import { type CodexUsageSnapshot, getNextResetAt } from "./usage";
 import { fetchCodexUsage } from "./usage-client";
 
